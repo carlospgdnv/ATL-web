@@ -1,0 +1,9 @@
+{
+  "name": "atlweb-local-ui",
+  "private": true,
+  "dependencies": {
+    "monaco-editor": "0.52.2",
+    "@xterm/xterm": "5.5.0",
+    "@xterm/addon-fit": "0.10.0"
+  }
+}

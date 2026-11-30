@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "plants": [],
+  "devices": [
+    {
+      "name": "10.9.162.154",
+      "host": "10.9.162.154",
+      "port": 22,
+      "username": "root",
+      "plant_id": null,
+      "model": "",
+      "environment": "PRODUCTION",
+      "remote_path": "/home/MoxaApp",
+      "id": "fdef081103c24643bae95e0405a5cfe7"
+    }
+  ],
+  "profiles": [],
+  "settings": {
+    "theme": "dark"
+  }
+}
